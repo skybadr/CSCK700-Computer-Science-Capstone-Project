@@ -1,0 +1,38 @@
+{
+ "n_prompts": 132,
+ "rate": 0.5,
+ "cap": 200,
+ "checks_all_prompts": {
+  "payload_identical_ABC": 132,
+  "A_contains_cue_like_word": 0,
+  "P_keeps_cue_marker": 88,
+  "P_keeps_cue_verbatim": 0,
+  "S_marker_detected": 110,
+  "S_identical_to_P": 22,
+  "S_identical_to_B": 0
+ },
+ "B_vs_C_o200k_mismatches": [],
+ "final_mean_o200k_by_condition": {
+  "U": 126.5,
+  "P": 60.6,
+  "S": 64.3,
+  "A": 57.0,
+  "B": 65.6,
+  "C": 65.6
+ },
+ "final_token_reduction_vs_U_cl100k": {
+  "P": 0.502,
+  "S": 0.478,
+  "A": 0.533,
+  "B": 0.468,
+  "C": 0.468
+ },
+ "neutral_phrase_use": {
+  "مع خالص الشكر والتقدير لك.": 23,
+  "شكراً جزيلاً.": 34,
+  "شكراً جزيلاً لك.": 23,
+  "أتمنى لك يوماً سعيداً.": 20,
+  "أشكرك مقدماً على وقتك ومساعدتك.": 10,
+  "مع خالص الشكر والتقدير.": 10
+ }
+}

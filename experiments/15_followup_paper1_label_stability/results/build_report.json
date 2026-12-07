@@ -1,0 +1,35 @@
+{
+ "stability_n": 200,
+ "stability_by_category": {
+  "instruction": 50,
+  "summarisation": 50,
+  "qa": 50,
+  "creative": 50
+ },
+ "fresh_final_n": 200,
+ "fresh_pilot_n": 12,
+ "fresh_final_by_category_band": {
+  "instruction/medium": 19,
+  "instruction/long": 7,
+  "instruction/short": 24,
+  "summarisation/long": 17,
+  "summarisation/medium": 21,
+  "summarisation/short": 12,
+  "qa/medium": 18,
+  "qa/long": 21,
+  "qa/short": 11,
+  "creative/long": 12,
+  "creative/medium": 24,
+  "creative/short": 14
+ },
+ "fresh_final_by_source": {
+  "XL-Sum": 150,
+  "TyDi-QA": 50
+ },
+ "unfilled_band_quotas": {
+  "instruction": {},
+  "summarisation": {},
+  "qa": {},
+  "creative": {}
+ }
+}

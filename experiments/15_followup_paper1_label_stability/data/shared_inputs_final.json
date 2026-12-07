@@ -1,0 +1,29 @@
+[
+ {
+  "sample": "stability",
+  "prompt_id": "exam-inst-093",
+  "repeat": 1,
+  "candidates": [
+   "llmlingua2@0.5",
+   "llmlingua2@0.3"
+  ]
+ },
+ {
+  "sample": "stability",
+  "prompt_id": "exam-inst-093",
+  "repeat": 2,
+  "candidates": [
+   "llmlingua2@0.5",
+   "llmlingua2@0.3"
+  ]
+ },
+ {
+  "sample": "stability",
+  "prompt_id": "exam-inst-093",
+  "repeat": 3,
+  "candidates": [
+   "llmlingua2@0.5",
+   "llmlingua2@0.3"
+  ]
+ }
+]

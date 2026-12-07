@@ -1,0 +1,49 @@
+{
+ "rejects_before_fill": {
+  "qa_cue_like": 26,
+  "qa_length_or_gold": 10,
+  "qa_overlap_or_script": 2,
+  "summ_cue_like": 91,
+  "summ_length_or_script": 5,
+  "inst_length_or_script": 493,
+  "inst_cue_like": 48,
+  "inst_diacritisation_task": 5,
+  "inst_overlap": 4
+ },
+ "final_by_task_cue": {
+  "qa/words": 13,
+  "qa/brevity": 14,
+  "qa/sentences": 13,
+  "summarisation/bullets": 10,
+  "summarisation/brevity": 10,
+  "summarisation/words": 10,
+  "summarisation/sentences": 10,
+  "instruction/brevity": 10,
+  "instruction/bullets": 10,
+  "instruction/words": 10,
+  "instruction/sentences": 10
+ },
+ "final_by_source": {
+  "TyDi-QA": 40,
+  "XL-Sum": 40,
+  "Aya": 24,
+  "CIDAR": 16
+ },
+ "task_tokens_cl100k": {
+  "qa": [
+   132,
+   348,
+   590
+  ],
+  "summarisation": [
+   116,
+   316,
+   567
+  ],
+  "instruction": [
+   60,
+   112,
+   359
+  ]
+ }
+}

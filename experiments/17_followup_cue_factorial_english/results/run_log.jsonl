@@ -1,0 +1,1 @@
+{"label": "exp17-final", "started_utc": "2026-12-08T19:53:20.703327+00:00", "finished_utc": "2026-12-08T19:57:45.842280+00:00", "n_calls": 1200, "todo_at_start": 1200, "new_successful": 1200, "failed_after_retries": 0, "retries_used": 0, "spent_total_usd": 0.132324, "stopped": null, "budget_usd": 0.36470379999999997, "seed": 20261208}

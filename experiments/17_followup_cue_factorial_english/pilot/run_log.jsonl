@@ -1,0 +1,1 @@
+{"label": "exp17-pilot", "started_utc": "2026-12-08T19:52:38.394444+00:00", "finished_utc": "2026-12-08T19:53:04.292290+00:00", "n_calls": 120, "todo_at_start": 120, "new_successful": 120, "failed_after_retries": 0, "retries_used": 0, "spent_total_usd": 0.011669, "stopped": null, "budget_usd": 0.3763726, "seed": 20261208}
